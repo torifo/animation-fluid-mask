@@ -4,7 +4,7 @@
 
 > デモは架空フォトグラファー/スタジオの作品ギャラリー（Tidal Drift / Ember Fields / Moss Protocol / Noct Suite）として実装。ケーススタディや写真シリーズの閲覧に使える実用構成。
 
-**Live demo**: `./index.html`
+**Live demo**: https://torifo.github.io/animation-fluid-mask/
 
 ## 概要
 
