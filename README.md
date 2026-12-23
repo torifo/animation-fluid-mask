@@ -112,4 +112,6 @@ const WOBBLE = 0.32;
 
 ## ライセンス
 
+[MIT](LICENSE) © 2026 torifo
+
 ANIMATION DESIGN STUDY の一部として公開（コピペ自由）。
