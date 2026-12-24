@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>流体マスク遷移 — Animation Studies</title>
   <meta name="description" content="波打つ液体カーテンが立ち上がって画面を覆い、中身を差し替えて引く流体マスク遷移。Resn / Codrops Gallery 風。" />
+  <meta name="theme-color" content="#f4f3ee" />
+  <link rel="canonical" href="https://torifo.github.io/animation-fluid-mask/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 24 24'><path fill='%23f4f3ee' d='M-3-3h24v24H-3z'/><path stroke='%230a0a0a' stroke-width='3' stroke-dasharray='3 2' d='M0 1.5h18M0 6.5h18M0 11.5h18M0 16.5h18'/><path fill='%23ff2d55' d='M14 4h5v5h-5z'/></svg>" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="流体マスク遷移 — Animation Studies" />
+  <meta property="og:description" content="波打つ液体カーテンが立ち上がって画面を覆い、中身を差し替えて引く流体マスク遷移。Resn / Codrops Gallery 風。" />
+  <meta property="og:url" content="https://torifo.github.io/animation-fluid-mask/" />
+  <meta property="og:image" content="https://torifo.github.io/animation-fluid-mask/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="流体マスク遷移 — Animation Studies" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -12,33 +24,42 @@
 </head>
 <body>
 
+<a class="skip" href="#main">本文へ</a>
 <header class="site">
-  <a class="back" href="../">
-    <span class="arrow">←</span>
-    <span>ANIMATION · INDEX</span>
-  </a>
+  <button class="back" type="button" popovertarget="anim-index">
+    <svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="3" stroke-dasharray="3 2" d="M0 1.5h18M0 6.5h18M0 11.5h18M0 16.5h18"/><path class="here" d="M14 4h5v5h-5z"/></svg>
+    <span><span class="wide">ANIMATION · </span>INDEX</span>
+  </button>
   <span class="cell-marker">FLUID MASK</span>
+  <nav id="anim-index" class="anim-index" popover aria-label="16 の習作">
+    <div class="use" aria-hidden="true"><span></span><span>はじまり</span><span>スクロール</span><span>ホバー</span><span>切り替え</span></div>
+    <div class="row"><b>幾何学</b><ul><li><a href="https://torifo.github.io/animation-grid-reveal/">グリッドリビール</a></li><li><a href="https://torifo.github.io/animation-line-draw/">ライン描画</a></li><li><a href="https://torifo.github.io/animation-rect-ripple/">矩形リップル</a></li><li><a href="https://torifo.github.io/animation-iris-shutter/">アイリス遷移</a></li></ul></div>
+    <div class="row"><b>流体</b><ul><li><a href="https://torifo.github.io/animation-blob-morph/">ブロブ変形</a></li><li><a href="https://torifo.github.io/animation-wave-parallax/">波のパララックス</a></li><li><a href="https://torifo.github.io/animation-liquid-cursor/">液体カーソル</a></li><li><a href="https://torifo.github.io/animation-fluid-mask/" aria-current="page">流体マスク</a></li></ul></div>
+    <div class="row"><b>文字</b><ul><li><a href="https://torifo.github.io/animation-letter-split/">文字の組み上げ</a></li><li><a href="https://torifo.github.io/animation-scroll-type/">拡縮タイポ</a></li><li><a href="https://torifo.github.io/animation-text-shuffle/">文字シャッフル</a></li><li><a href="https://torifo.github.io/animation-page-swipe/">頁名スワイプ</a></li></ul></div>
+    <div class="row"><b>立体</b><ul><li><a href="https://torifo.github.io/animation-card-rotate/">カード回転</a></li><li><a href="https://torifo.github.io/animation-layered-parallax/">重なる層</a></li><li><a href="https://torifo.github.io/animation-tilt-card/">ティルト</a></li><li><a href="https://torifo.github.io/animation-camera-dive/">カメラ遷移</a></li></ul></div>
+  </nav>
 </header>
 
-<main>
+<main id="main">
 
   <!-- ─── The Reusable Component（ギャラリー） ─── -->
   <div class="fluid" data-fluid-mask>
+    <h1 class="fm-head"><span>液体が満ちて、</span><span>作品が替わる。</span></h1>
 
-    <div class="fm-stage" data-fm-stage>
+    <div class="fm-stage" data-fm-stage aria-live="polite">
 
       <section class="fm-panel fm-p1 is-active" data-fm-name="Tidal Drift" style="--c:#1b5e9b">
-        <span class="fm-art"></span>
+        <span class="fm-art" aria-hidden="true"></span>
         <div class="fm-cap">
           <span class="fm-cap-no">01</span>
           <h2 class="fm-title">Tidal Drift</h2>
-          <span class="fm-meta">Photography · 海岸線リサーチ · 2025</span>
-          <p class="fm-desc">3 週間の沿岸踏査から選んだ 12 カット。引き波の数秒だけ現れる砂の模様を追った series。</p>
+          <span class="fm-meta"><span>Photography</span> <span>海岸線リサーチ</span> <span>2025</span></span>
+          <p class="fm-desc">3&nbsp;週間の<wbr>沿岸踏査から<wbr>選んだ 12&nbsp;カット。<wbr>引き波の<wbr>数秒だけ<wbr>現れる<wbr>砂の模様を<wbr>追った<wbr>シリーズ。</p>
         </div>
       </section>
 
       <section class="fm-panel fm-p2" data-fm-name="Ember Fields" style="--c:#ff3b5c">
-        <span class="fm-art">
+        <span class="fm-art" data-fm-grass aria-hidden="true">
           <span class="fm-ember-sun"></span>
           <span class="fm-ember-rays"></span>
           <span class="fm-ember-grain"></span>
@@ -46,50 +67,48 @@
         <div class="fm-cap">
           <span class="fm-cap-no">02</span>
           <h2 class="fm-title">Ember Fields</h2>
-          <span class="fm-meta">Editorial · 秋季キャンペーン · 2025</span>
-          <p class="fm-desc">夕暮れの草地を舞台にしたファッション・エディトリアル。逆光と粒状感で温度を作った 8 ページ。</p>
+          <span class="fm-meta"><span>Editorial</span> <span>秋季キャンペーン</span> <span>2025</span></span>
+          <p class="fm-desc">夕暮れの<wbr>草地を<wbr>舞台にした<wbr>ファッション・<wbr>エディトリアル。<wbr>逆光と<wbr>粒状感で<wbr>温度を<wbr>作った 8&nbsp;ページ。</p>
         </div>
       </section>
 
       <section class="fm-panel fm-p3" data-fm-name="Moss Protocol" style="--c:#1f8a5a">
-        <span class="fm-art"></span>
-        <canvas class="fm-canvas" data-fm-moss aria-hidden="true"></canvas>
+        <span class="fm-art" aria-hidden="true"><canvas class="fm-canvas" data-fm-moss></canvas></span>
         <div class="fm-cap">
           <span class="fm-cap-no">03</span>
           <h2 class="fm-title">Moss Protocol</h2>
-          <span class="fm-meta">Installation · ジェネラティブ · 2024</span>
-          <p class="fm-desc">苔の生長データを音と粒子に変換した常設インスタレーション。来場者の距離で密度が変わる。</p>
+          <span class="fm-meta"><span>Installation</span> <span>ジェネラティブ</span> <span>2024</span></span>
+          <p class="fm-desc">苔の<wbr>生長データを<wbr>音と<wbr>粒子に<wbr>変換した<wbr>常設<wbr>インスタレーション。<wbr>来場者の<wbr>距離で<wbr>密度が<wbr>変わる。</p>
         </div>
       </section>
 
       <section class="fm-panel fm-p4" data-fm-name="Noct Suite" style="--c:#1a1a22">
-        <span class="fm-art"></span>
-        <svg class="fm-sky" viewBox="0 0 1000 400" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-          <path class="fm-sky-line" d="M0 400 L0 250 L60 250 L60 185 L130 185 L130 285 L200 285 L200 150 L245 150 L245 225 L320 225 L320 105 L362 105 L362 265 L445 265 L445 205 L525 205 L525 130 L585 130 L585 300 L665 300 L665 165 L725 165 L725 245 L820 245 L820 95 L862 95 L862 255 L945 255 L945 205 L1000 205 L1000 400 Z"/>
-        </svg>
+        <span class="fm-art" aria-hidden="true">
+          <svg class="fm-sky" viewBox="0 0 1000 400" preserveAspectRatio="xMaxYMax meet">
+            <path class="fm-sky-line" d="M0 400 L0 250 L60 250 L60 185 L130 185 L130 285 L200 285 L200 150 L245 150 L245 225 L320 225 L320 105 L362 105 L362 265 L445 265 L445 205 L525 205 L525 130 L585 130 L585 300 L665 300 L665 165 L725 165 L725 245 L820 245 L820 95 L862 95 L862 255 L945 255 L945 205 L1000 205 L1000 400 Z"/>
+          </svg>
+        </span>
         <div class="fm-cap">
           <span class="fm-cap-no">04</span>
           <h2 class="fm-title">Noct Suite</h2>
-          <span class="fm-meta">Motion · タイトルシーケンス · 2024</span>
-          <p class="fm-desc">深夜帯ドラマのオープニング。光の筋だけで都市の輪郭を描く 45 秒のモーション。</p>
+          <span class="fm-meta"><span>Motion</span> <span>タイトルシーケンス</span> <span>2024</span></span>
+          <p class="fm-desc">深夜帯ドラマの<wbr>オープニング。<wbr>光の筋だけで<wbr>都市の<wbr>輪郭を<wbr>描く 45&nbsp;秒の<wbr>モーション。</p>
         </div>
       </section>
 
       <!-- 液体カーテン -->
-      <svg class="fm-veil" data-fm-veil viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
-        <path data-fm-path d="" />
-      </svg>
+      <svg class="fm-veil" data-fm-veil aria-hidden="true"><path data-fm-path d="" /></svg>
     </div>
 
     <div class="fm-ui">
-      <button class="fm-btn" data-fm-prev aria-label="前の作品">←</button>
-      <div class="fm-thumbs" data-fm-thumbs></div>
-      <button class="fm-btn" data-fm-next aria-label="次の作品">→</button>
+      <div class="fm-thumbs" data-fm-thumbs role="group" aria-label="作品を選ぶ"></div>
+      <div class="fm-step">
+        <button class="fm-btn" type="button" data-fm-prev aria-label="前の作品">←</button>
+        <span class="fm-count" data-fm-count>01 / 04</span>
+        <button class="fm-btn" type="button" data-fm-next aria-label="次の作品">→</button>
+      </div>
     </div>
-    <div class="fm-foot">
-      <span class="fm-count" data-fm-count>01 / 04</span>
-      <span class="fm-hint">← → / サムネイル で作品を切り替え</span>
-    </div>
+    <p class="fm-hint">絵を<wbr>指か<wbr>カーソルで<wbr>横に<wbr>払うと、液体がついてくる。押すと<wbr>次の<wbr>作品へ。<span class="fm-keys">← → キーでも<wbr>替わる。</span></p>
   </div>
 
   <!-- ─── Usage notes ─── -->
@@ -99,29 +118,30 @@
       <div class="note">
         <span class="note-no">01</span>
         <h3>2 ファイルをコピー</h3>
-        <p><code>style.css</code> / <code>script.js</code> を移植先へ。外部依存ゼロ、WebGL なし。</p>
+        <p><code>style.css</code>（COMPONENT の<wbr>印の<wbr>中）と <code>script.js</code> を<wbr>移植先へ。外部依存ゼロ、WebGL なし。</p>
       </div>
       <div class="note">
         <span class="note-no">02</span>
         <h3>マークアップ</h3>
-        <p><code>.fluid[data-fluid-mask]</code> に、パネル群（<code>.fm-panel[data-fm-name]</code>、色は <code>--c</code>）と液体カーテン <code>&lt;svg data-fm-veil&gt;&lt;path data-fm-path&gt;</code> を置く。</p>
+        <p><code>.fluid[data-fluid-mask]</code> に、パネル群（<code>.fm-panel[data-fm-name]</code>、色は <code>--c</code>）と<wbr>液体カーテン（<code>&lt;svg data-fm-veil&gt;</code> の<wbr>中に <code>&lt;path data-fm-path&gt;</code>）を<wbr>置く。札は<wbr>枚数ぶん<wbr>自動で<wbr>並ぶ。</p>
       </div>
       <div class="note">
         <span class="note-no">03</span>
         <h3>覆う → 差し替え → 引く</h3>
-        <p>波打つ path が下から立ち上がり画面を覆う（覆い色＝次パネル色）。覆い切った瞬間にパネルを差し替え、path が引いて新パネルが現れる。</p>
+        <p>波打つ path が<wbr>下から<wbr>立ち上がり<wbr>画面を<wbr>覆う<wbr>（覆い<wbr>色＝次パネル色）。覆い<wbr>切った<wbr>瞬間に<wbr>パネルを<wbr>差し替え、path が<wbr>引いて<wbr>新パネルが<wbr>現れる。横に<wbr>払う<wbr>間は、触れた<wbr>所が<wbr>盛り<wbr>上がってついてくる。</p>
       </div>
     </div>
 
     <h3 class="sub-h">カスタマイズ可能な CSS 変数</h3>
     <div class="vars">
-      <div class="var"><code>--fm-stage-h</code><span>ステージ高さ</span><em>min(78vh,620px)</em></div>
+      <div class="var"><code>--fm-stage-h</code><span>ステージの<wbr>高さ<wbr>（文字が<wbr>多いと<wbr>伸びる）</span><em>min(62svh,620px)</em></div>
     </div>
     <h3 class="sub-h">JS 定数（<code>script.js</code> 冒頭）</h3>
     <div class="vars">
-      <div class="var"><code>COVER / REVEAL</code><span>覆う / 引く 各フェーズの時間(ms)</span><em>640 / 640</em></div>
-      <div class="var"><code>AMP</code><span>波の振幅（viewBox 600 基準）</span><em>46</em></div>
-      <div class="var"><code>WOBBLE</code><span>縁の揺らぎ速度</span><em>0.18</em></div>
+      <div class="var"><code>COVER / REVEAL</code><span>覆う・<wbr>引くの<wbr>時間（ms）</span><em>640 / 640</em></div>
+      <div class="var"><code>AMP</code><span>波の<wbr>振幅（px。枠の<wbr>幅の 8% まで）</span><em>46</em></div>
+      <div class="var"><code>WOBBLE</code><span>縁の<wbr>揺らぎ<wbr>（大きいほどゆっくり）</span><em>0.18</em></div>
+      <div class="var"><code>PEEK</code><span>初めて<wbr>見えたとき<wbr>寄せる<wbr>波の<wbr>高さ<wbr>（0〜1）</span><em>0.34</em></div>
     </div>
   </section>
 
@@ -129,7 +149,7 @@
 
 <footer>
   <span>© 2026 ANIMATION DESIGN STUDY</span>
-  <a href="../">← INDEX</a>
+  <a href="https://torifo.github.io/animation-letter-split/">次の習作：文字の組み上げ<span aria-hidden="true"> →</span></a>
 </footer>
 
 <script src="./script.js"></script>
